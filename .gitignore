@@ -1,0 +1,50 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# JetBrains / WebStorm
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code / Cursor / Grok Build
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# Node.js / local testing
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+coverage/
+
+# Secrets, keys & local env files (NEVER commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+.clasp.json
+.clasprc.json
+
+# Personal backups, archives & temporary exports
+*.zip
+*.tar.gz
+*.csv
+*.xlsx
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
