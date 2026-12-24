@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Minimal Expense Tracker — Google Sheets + Apps Script">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#94a3b8"/>
+      <stop offset="0.5" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#dots)"/>
+  <circle cx="1180" cy="40" r="180" fill="#6366f1" opacity="0.12"/>
+  <circle cx="860" cy="360" r="140" fill="#10b981" opacity="0.10"/>
+
+  <!-- Wordmark -->
+  <g font-family="'Comic Sans MS','Chalkboard SE','Comic Neue',Verdana,sans-serif">
+    <text x="80" y="128" font-size="26" font-weight="bold" fill="#a5b4fc" letter-spacing="4">GOOGLE SHEETS + APPS SCRIPT</text>
+    <text x="76" y="196" font-size="64" font-weight="bold" fill="#ffffff">Minimal Expense Tracker</text>
+    <rect x="80" y="216" width="220" height="8" rx="4" fill="url(#accent)"/>
+    <text x="80" y="266" font-size="24" fill="#cbd5e1">Bill &amp; subscription calendar · Spend heatmap · Free-trial alerts</text>
+  </g>
+
+  <!-- Pills -->
+  <g font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="18" font-weight="bold">
+    <rect x="80" y="292" width="128" height="38" rx="19" fill="#ffffff" opacity="0.08" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="144" y="317" text-anchor="middle" fill="#e0e7ff">Open source</text>
+    <rect x="220" y="292" width="118" height="38" rx="19" fill="#ffffff" opacity="0.08" stroke="#34d399" stroke-width="1.5"/>
+    <text x="279" y="317" text-anchor="middle" fill="#d1fae5">Zero cost</text>
+    <rect x="350" y="292" width="124" height="38" rx="19" fill="#ffffff" opacity="0.08" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="412" y="317" text-anchor="middle" fill="#fef3c7">Local-first</text>
+    <rect x="486" y="292" width="150" height="38" rx="19" fill="#ffffff" opacity="0.08" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="561" y="317" text-anchor="middle" fill="#fce7f3">INR · USD · GBP</text>
+  </g>
+
+  <!-- Spiral flip calendar illustration -->
+  <g transform="translate(905 34)">
+    <rect x="26" y="44" width="270" height="262" rx="26" fill="#6366f1" opacity="0.35"/>
+    <rect x="13" y="34" width="292" height="262" rx="26" fill="#818cf8" opacity="0.45"/>
+    <g filter="url(#shadow)">
+      <rect x="0" y="22" width="318" height="262" rx="26" fill="url(#paper)"/>
+    </g>
+    <path d="M0 48c0-14.4 11.6-26 26-26h266c14.4 0 26 11.6 26 26v42H0z" fill="#4f46e5"/>
+    <line x1="0" y1="100" x2="318" y2="100" stroke="#c7d2fe" stroke-width="2.5" stroke-dasharray="5 6"/>
+    <text x="159" y="66" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="24" font-weight="bold" fill="#ffffff">December 2026</text>
+
+    <g fill="#312e81">
+      <circle cx="40" cy="34" r="8"/><circle cx="100" cy="34" r="8"/><circle cx="159" cy="34" r="8"/><circle cx="218" cy="34" r="8"/><circle cx="278" cy="34" r="8"/>
+    </g>
+    <g fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round">
+      <path d="M34 44V14c0-16 12-16 12 0v30"/>
+      <path d="M94 44V14c0-16 12-16 12 0v30"/>
+      <path d="M153 44V14c0-16 12-16 12 0v30"/>
+      <path d="M212 44V14c0-16 12-16 12 0v30"/>
+      <path d="M272 44V14c0-16 12-16 12 0v30"/>
+    </g>
+
+    <!-- weekday labels -->
+    <g font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="13" font-weight="bold" fill="#94a3b8" text-anchor="middle">
+      <text x="36" y="122">M</text><text x="85" y="122">T</text><text x="134" y="122">W</text><text x="183" y="122">T</text><text x="232" y="122">F</text><text x="281" y="122">S</text>
+    </g>
+    <!-- day cells -->
+    <g fill="#e2e8f0">
+      <rect x="16" y="132" width="40" height="34" rx="10"/><rect x="65" y="132" width="40" height="34" rx="10"/><rect x="114" y="132" width="40" height="34" rx="10"/><rect x="163" y="132" width="40" height="34" rx="10"/><rect x="212" y="132" width="40" height="34" rx="10"/><rect x="261" y="132" width="40" height="34" rx="10"/>
+      <rect x="16" y="176" width="40" height="34" rx="10"/><rect x="65" y="176" width="40" height="34" rx="10"/><rect x="163" y="176" width="40" height="34" rx="10"/><rect x="212" y="176" width="40" height="34" rx="10"/><rect x="261" y="176" width="40" height="34" rx="10"/>
+      <rect x="16" y="220" width="40" height="34" rx="10"/><rect x="114" y="220" width="40" height="34" rx="10"/><rect x="163" y="220" width="40" height="34" rx="10"/><rect x="261" y="220" width="40" height="34" rx="10"/>
+    </g>
+    <!-- heatmap tint -->
+    <rect x="65" y="220" width="40" height="34" rx="10" fill="#a7f3d0"/>
+    <rect x="212" y="220" width="40" height="34" rx="10" fill="#6ee7b7"/>
+    <!-- bill badges -->
+    <rect x="110" y="172" width="50" height="42" rx="13" fill="#ef4444"/>
+    <text x="135" y="200" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">A</text>
+    <rect x="208" y="216" width="50" height="42" rx="13" fill="#0f172a"/>
+    <text x="233" y="244" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">X</text>
+    <rect x="12" y="216" width="50" height="42" rx="13" fill="#f59e0b"/>
+    <text x="37" y="244" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-size="17" font-weight="bold" fill="#ffffff">+2</text>
+    <!-- page curl corner -->
+    <path d="M318 232v26c0 14.4-11.6 26-26 26h-30z" fill="#c7d2fe"/>
+    <path d="M262 284c22-4 44-24 56-52v26c0 14.4-11.6 26-26 26z" fill="#e0e7ff"/>
+  </g>
+
+  <!-- Rupee coin -->
+  <circle cx="905" cy="300" r="46" fill="url(#coin)" stroke="#ecfdf5" stroke-width="6"/>
+  <circle cx="905" cy="300" r="35" fill="none" stroke="#a7f3d0" stroke-width="2.5" opacity="0.8"/>
+  <text x="905" y="316" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE',Verdana,sans-serif" font-weight="bold" font-size="50" fill="#ffffff">₹</text>
+</svg>
