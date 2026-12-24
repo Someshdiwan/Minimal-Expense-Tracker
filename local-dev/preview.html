@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minimal Expense Tracker v8 — Local Preview</title>
+</head>
+<body>
+<!--
+  Local preview harness. Usage:
+    preview.html                                   -> Add tab, light
+    preview.html?view=cal&mode=bills&theme=light
+    preview.html?view=cal&mode=heatmap&theme=dark
+    preview.html?view=cal&sheet=bill               -> Add Bill bottom sheet
+    preview.html?view=cal&sheet=day&day=2026-12-25  -> Day tap bottom sheet
+  Loads ../apps-script/App.html and injects preview-mock.js (google.script.run mock + dummy data).
+-->
+<div id="status" style="font-family:sans-serif;padding:12px">Loading preview…</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  Promise.all([
+    fetch('../apps-script/App.html').then(function (r) { return r.text(); }),
+    fetch('preview-mock.js').then(function (r) { return r.text(); })
+  ]).then(function (res) {
+    var html = res[0].replace(/<\?!=\s*boot\s*\?>/g, 'null').replace(/<\?!=\s*key\s*\?>/g, '"PREVIEW"');
+    var theme = q.get('theme') === 'dark' ? 'dark' : 'light';
+    var mode = q.get('mode') || 'bills';
+    var pre = '<script>' + res[1] + '\ntry{localStorage.clear();localStorage.setItem("et_theme","' + theme + '");localStorage.setItem("et_cal_mode_v8","' + mode + '");}catch(e){}<\/script>';
+    html = html.replace('<head>', '<head>' + pre);
+    var view = q.get('view') || 'add';
+    var post = '<script>window.addEventListener("load",function(){setTimeout(function(){' +
+      'try{STATE.today="2026-12-24";applyData_(window.MOCK_DATA);switchTab(' + JSON.stringify(view) + ');' +
+      (q.get('sheet') === 'bill' ? 'openAddBill();' : '') +
+      (q.get('sheet') === 'day' ? 'openDaySheet(' + JSON.stringify(q.get('day') || '2026-12-25') + ');' : '') +
+      '}catch(err){document.title="ERR "+err.message;console.error(err);}' +
+      '},300);});<\/script>';
+    html = html.replace('</body>', post + '</body>');
+    document.open(); document.write(html); document.close();
+  }).catch(function (e) { document.getElementById('status').textContent = 'Preview failed: ' + e.message + ' (serve the repo folder over http)'; });
+})();
+<\/script>
+</body>
+</html>
