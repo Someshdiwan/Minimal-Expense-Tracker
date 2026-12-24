@@ -1,5 +1,7 @@
 # iOS Shortcut Setup Guide
 
+> **1-Tap Install:** **[Get the Daily Expense iOS Shortcut on iCloud](https://www.icloud.com/shortcuts/a5288b8c89d649f5adbc914973f976c7)** — after adding it, open the shortcut, find the **`Get contents of`** action, and paste your own `YOUR_DEPLOYMENT_ID` and `YOUR_SECRET_KEY` (from Apps Script `showKey()`). If you prefer building it manually instead, always **create and open a new blank shortcut first** so Siri never overwrites an existing shortcut.
+
 Open your Minimal Expense Tracker in 1 tap, or log money in a few seconds from your iPhone Home Screen, Lock Screen, Action Button, or Siri — using the plain-text Apps Script API.
 
 > **⚠️ Important:** Always **create and open a new blank shortcut first** (Shortcuts app → **+**) before adding any actions — or before asking Siri to build it — so you never overwrite an existing shortcut such as your Daily Hub or another tracker.
@@ -108,3 +110,21 @@ If you use **Apple Lockdown Mode**, Safari blocks external web fonts. The app's 
 
 ## Privacy Note
 Your Shortcut talks only to your own Apps Script deployment, which writes to your own Google Sheet. There is no bank login and no third-party service. If your key leaks, run `rotateKey()` and update your Shortcuts.
+
+---
+
+## Visual Walkthrough
+
+### Live iPhone Flow
+
+| 1. Choose Type | 2. Enter Amount | 3. Optional Note | 4. Currency | 5. Instant Confirmation |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Step 1](../screenshots/shortcut-step1-type.jpg) | ![Step 2](../screenshots/shortcut-step2-amount.jpg) | ![Step 3](../screenshots/shortcut-step3-note.jpg) | ![Step 4](../screenshots/shortcut-step4-currency.jpg) | ![Step 5](../screenshots/shortcut-step5-notification.jpg) |
+
+### Apple Shortcuts Action Reference
+
+> In the **`Get contents of`** action below, replace the redacted deployment ID and secret key with your own `YOUR_DEPLOYMENT_ID` and `YOUR_SECRET_KEY` from Apps Script (`showKey()`).
+
+| Part 1 · Menu, Type, Amount & Note | Part 2 · URL Encode, Currency, Request & Notification |
+| :---: | :---: |
+| ![Shortcuts Setup Part 1](../screenshots/shortcut-setup-part1.png) | ![Shortcuts Setup Part 2](../screenshots/shortcut-setup-part2-blurred.png) |
